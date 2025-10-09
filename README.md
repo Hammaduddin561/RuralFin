@@ -91,7 +91,7 @@ Feedback to User
 
 ```powershell
 # Clone repository
-git clone <your-repo-url>
+git clone https://github.com/Hammaduddin561/RuralFin
 cd RuralFin
 
 # OR download and extract ZIP
@@ -174,7 +174,7 @@ Verify phone number and detect fraud.
 **Request:**
 ```json
 {
-  "phone_number": "+919876543210",
+  "phone_number": "999999091000",
   "device_id": "DEVICE_12345",
   "voice_input": "My phone number is nine eight seven six...",
   "language": "en"
@@ -186,7 +186,7 @@ Verify phone number and detect fraud.
 {
   "status": "success",
   "verification_status": "SUCCESS",
-  "phone_number": "+919876543210",
+  "phone_number": "999999091000",
   "verification_results": {
     "number_verification": {...},
     "sim_swap": {...},
@@ -211,13 +211,13 @@ Get last verification status for a phone number.
 
 **Request:**
 ```
-GET /status/+919876543210
+GET /status/999999091000
 ```
 
 **Response:**
 ```json
 {
-  "phone_number": "+919876543210",
+  "phone_number": "999999091000",
   "status": "SUCCESS",
   "verification_results": {...},
   "fraud_detection": {...},
@@ -238,7 +238,7 @@ Simulate fraud scenarios for demo (Hackathon only).
 **Request:**
 ```json
 {
-  "phone_number": "+919876543210",
+  "phone_number": "999999091000",
   "scenario": "sim_swap"
 }
 ```
@@ -312,7 +312,7 @@ This application integrates **12 Nokia Network-as-Code APIs**:
    - Show the clean, professional UI
 
 3. **Perform Successful Verification**
-   - Phone: `+919876543210`
+   - Phone: `999999091000`
    - Device ID: `DEVICE_12345`
    - Voice Input: "My number is nine eight seven six five four three two one zero"
    - Click "Start Verification"
