@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RuralFin VoiceVerify - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .tagline {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .logo {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            text-align: left;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .feature {
+            margin: 15px 0;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-icon {
+            font-size: 1.5em;
+            margin-right: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: #28a745;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin: 10px 0;
+        }
+
+        .info {
+            margin-top: 30px;
+            padding: 20px;
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            border-radius: 5px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">📞🔐</div>
+        <h1>RuralFin VoiceVerify</h1>
+        <p class="tagline">Voice-first KYC & Fraud Verification for Rural India</p>
+        <div class="status-badge">✅ System Online</div>
+
+        <div class="features">
+            <div class="feature">
+                <span class="feature-icon">🎤</span>
+                <div>
+                    <strong>Voice-First Interface</strong><br>
+                    No typing needed - works in local languages
+                </div>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">🔒</span>
+                <div>
+                    <strong>Nokia Network APIs</strong><br>
+                    Real-time number verification & fraud detection
+                </div>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">🚨</span>
+                <div>
+                    <strong>Advanced Fraud Detection</strong><br>
+                    SIM swap, device swap, and scam signal alerts
+                </div>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">📡</span>
+                <div>
+                    <strong>Quality of Service</strong><br>
+                    Guaranteed network quality for verification calls
+                </div>
+            </div>
+        </div>
+
+        <a href="/dashboard" class="btn">🖥️ Open Dashboard</a>
+        <a href="/api/info" class="btn" style="background: linear-gradient(135deg, #28a745 0%, #20c997 100%);">📚 API Documentation</a>
+
+        <div class="info">
+            <strong>ℹ️ For Hackathon Judges:</strong><br>
+            This is a fully functional prototype demonstrating voice-first financial verification using Nokia Network-as-Code APIs. Access the dashboard to see real-time fraud detection and verification status.
+        </div>
+    </div>
+</body>
+</html>
