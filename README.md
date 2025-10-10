@@ -450,15 +450,6 @@ Built with ❤️ for rural India's financial inclusion
 
 ---
 
-## 📞 Contact
-
-For questions, support, or partnerships:
-- GitHub: [Your GitHub]
-- Email: [Your Email]
-- Website: [Your Website]
-
----
-
 ## 🙏 Acknowledgments
 
 - **Nokia** – For Network-as-Code APIs enabling telecom-grade fraud detection
@@ -493,5 +484,5 @@ For questions, support, or partnerships:
 
 ---
 
-**Made for Financial Inclusion Hackathon 2025** 🏆
+**Made for GSMA Open Gateway Hackathon 2025** 🏆
 
